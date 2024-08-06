@@ -12,6 +12,9 @@ body{
 p{
     text-align: center;
 }
-img{
+.img{
+    display: flex;
+    justify-content: center ;
     width: 500px;
+    
 }
