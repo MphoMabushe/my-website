@@ -4,3 +4,7 @@ h1{
 body{
     background:#CCAD6C ;
 }
+.links{
+    display: flex;
+    justify-content:space-evenly;
+}
